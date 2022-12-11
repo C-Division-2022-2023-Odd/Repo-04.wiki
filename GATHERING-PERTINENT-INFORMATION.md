@@ -1,4 +1,4 @@
-|SL NO|PROJECT |LIST OF ELECTRONIC COMPPNENTS|LIST OF MECHANICAL COMPONENTS| MECHANISM'S WORKING PRINCIPLE|FUNCTION|TEAM MEMBER NAME |ROLL NO|LINK    |
+|SL NO|PROJECT |LIST OF ELECTRONIC COMPONENTS|LIST OF MECHANICAL COMPONENTS| MECHANISM'S WORKING PRINCIPLE|FUNCTION|TEAM MEMBER NAME |ROLL NO|LINK    |
 |-----|--------|------------------------------|----------------------------|------------------------------|-------- |----------------|-------|------- |
 |1.   |ARTICULATED ROBOTS |                              |                            |                              |         |                | |   https://en.wikipedia.org/wiki/Articulated_robot     |
 |2.   |OVERHEAD CRANES |                              |                            |                              |         |NAGAVENI|310|http://www.meekamachinery.com/blog/different-types-of-material-handling-equipment-and-applications/|

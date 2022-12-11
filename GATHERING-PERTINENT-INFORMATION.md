@@ -1,15 +1,15 @@
-|SL NO|PROJECT |LIST OF ELECTRONIC COMPPNENTS|LIST OF MECHANICAL COMPONENTS| MECHANISM'S WORKING PRINCIPLE|FUNCTION|TEAM MEMBER NAME |LINK|ROLL NO|
-|-----|--------|------------------------------|----------------------------|------------------------------|-------- |----------|-----|------|
-|   1.  |        |                              |                            |                               |        |          |     |       |
-|  2.   |        |                               |                            |                               |        |          |     |       |
-|   3.   |        |                               |                           |                               |         |         |      |       | 
-|  4.     |        |                               |                           |                              |         |         |       |      |
-|   5.    |         |                              |                            |                             |         |          |       |      |
-|   6.    |         |                              |                            |                             |         |          |       |       |
-|     7.  |          |                              |                           |                              |         |          |       |       |
-|8.      |             |                              |                          |                             |          |          |        |      |
-|9.      |             |                              |                           |                             |          |          |        |      | 
-|10.     |            |                               |                           |                             |          |           |       |       |
-|11.     |            |                               |                            |                            |          |            |       |      |
-|12.     |            |                                |                            |                            |          |            |       |      | 
+|SL NO|PROJECT |LIST OF ELECTRONIC COMPPNENTS|LIST OF MECHANICAL COMPONENTS| MECHANISM'S WORKING PRINCIPLE|FUNCTION|TEAM MEMBER NAME |ROLL NO|LINK    |
+|-----|--------|------------------------------|----------------------------|------------------------------|-------- |----------------|-------|------- |
+|1.   |ARTICULATED ROBOTS |                              |                            |                              |         |                | |   https://en.wikipedia.org/wiki/Articulated_robot     |
+|2.   |OVERHEAD CRANES |                              |                            |                              |         |NAGAVENI|310|http://www.meekamachinery.com/blog/different-types-of-material-handling-equipment-and-applications/|
+|3.   |DERRICK CRANE |                              |                            |                              |         |                |       |https://www.britannica.com/technology/crane-materials-handling        | 
+|4.   |INDUSTRIAL CONVEYORS|                              |                            |                              |         |                |       |    https://www.dornerconveyors.com/asia/industries/material-handling    |
+|5.   |FANUC M-20iA/35M*|                              |                            |                              |         |                |       |https://www.fanucamerica.com/products/robots/series/m-20/m-20ia-35m        |
+|6.   |Pneumatic six axis material handling|                              |                            |                              |         |NAGAVENI                |310  | https://learnmech.com/pneumatic-six-axis-material-handling-robot-mechanical-project/    |
+|7.   | KUKA KR 60-3|                              |                            |                              |         |                |    |https://www.slideshare.net/ManojK55/material-handling-robots      |
+|8.   |FOUR AXIS MATERIAL HANDLING ROBOT USING MECHANICAL GRIPPER |                              |                            |                              |         |                |       |https://www.ijert.org/research/four-axis-material-handling-robot-using-mechanical-gripper-IJERTCONV5IS14007.pdf    |
+|9.   |CARTESIAN ROBOT|                              |                            |                              |         |                |  |https://www.linearmotiontips.com/what-is-a-cartesian-robot/ | 
+|10.  |COBOTS AND COLLABORATIVE ROBOTS|                              |                            |                              |         |NAGAVENI               |310|https://www.iqsdirectory.com/articles/automation-equipment/collaborative-robots.html#principle-of-collaborative-robots        |
+|11.  |MOBILE ROBOTS IN ELECTRONICS|                              |                            |                              |         |                |       |  https://images.app.goo.gl/QA5SHgmJho2qi1By9      |
+|12.  |MAGNETIC GRIPPERS FOR MANUFACTURERS|                              |                            |                              |         |                |       |    https://www.universal-robots.com/blog/magnetic-grippers-for-manufacturers/    | 
                             

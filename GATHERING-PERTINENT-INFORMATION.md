@@ -10,6 +10,6 @@
 |8.   |FOUR AXIS MATERIAL HANDLING ROBOT USING MECHANICAL GRIPPER |                              |                            |                              |         |                |       |https://www.ijert.org/research/four-axis-material-handling-robot-using-mechanical-gripper-IJERTCONV5IS14007.pdf    |
 |9.   |CARTESIAN ROBOT|                              |                            |                              |         |                |351  |https://www.linearmotiontips.com/what-is-a-cartesian-robot/ | 
 |10.  |COBOTS AND COLLABORATIVE ROBOTS|                              |                            |                              |         |NAGAVENI               |310|https://www.iqsdirectory.com/articles/automation-equipment/collaborative-robots.html#principle-of-collaborative-robots        |
-|11.  |MOBILE ROBOTS IN ELECTRONICS|                              |                            |                              |         |351                |       |  https://images.app.goo.gl/QA5SHgmJho2qi1By9      |
+|11.  |MOBILE ROBOTS IN ELECTRONICS|                              |                            |                              |         |                |  351    |  https://images.app.goo.gl/QA5SHgmJho2qi1By9      |
 |12.  |MAGNETIC GRIPPERS FOR MANUFACTURERS|                              |                            |                              |         |                |       |    https://www.universal-robots.com/blog/magnetic-grippers-for-manufacturers/    | 
                             

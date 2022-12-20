@@ -163,7 +163,7 @@ td
 </html>
 
 
-1.2 Basic Survey and requirements
+ 1.2 Basic Survey and requirements
 
                        Table 2: Observation from a literature survey
 

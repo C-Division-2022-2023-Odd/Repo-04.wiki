@@ -93,6 +93,8 @@ Design the machine which is of 1.5ft and the maximum weight of machine should be
 
 PROBLEM DEFINTION VERSION 1.3
 
+Design a semi-automatic material handling machine ,it should be portable and user- friendly.machine must not exceed the size of 1.5 ft ,and the budget to build this machine should not exceed Rs. 5000 .The machine should alert the user while in process and it should identify the obstacle while it is moving so that there is no disturbance.The electricity counsumed by the machine should be 2v .Material should drop within 1 to 2 min after picking up the product .       
+
 
 
 

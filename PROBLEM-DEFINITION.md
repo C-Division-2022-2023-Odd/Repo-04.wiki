@@ -2,7 +2,7 @@
 
 Need statement :THERE IS A NEED OF TRANSFERRING MATERIAL IN WORKING FROM ONE PLACE TO ANOTHERE PLACE USING ROBOTIC ARM OR FORKLIFT.  
 
-1.1 Question and answer:
+3.1 Question and answer:
                                                      Table 1: Questions and answers
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
@@ -163,9 +163,18 @@ td
 </html>
 
 
- 1.2 Basic Survey and requirements
+ 3.2 Basic Survey and requirements
 
                        Table 2: Observation from a literature survey
+
+|SL NO|OBSERVATION FROM SURVEY|REQUIREMENTS|
+|-----|-----------------------|------------|
+|1.|WEIGHT OF MACHINE |IT SHOULD BE EASY TO MOVE FROM ONE PLACE TO ANOTHER|
+|2.|NO OF OPERATIONS|MACHINE SHOULD COMPLETE ONE CYCLE OF PICK AND PLACE |
+|3.|COST |MACHINE SHOULD BE BUILT WITH MINIMUM BUDGET|
+|4.|ROBOT TO BE USED |IT IS USED TO MOVE FROM ONE PLACE 
+***
+|
 
 
 
